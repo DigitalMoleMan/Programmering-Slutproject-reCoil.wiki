@@ -1,8 +1,5 @@
 # System
 
-## Main
-
-
 ## Input
 listens for keyboard input, input can be read by other classes through getInput() which returns a boolean arrayList with the defined inputs.
 
